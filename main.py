@@ -1,6 +1,7 @@
-from fitness_toolkit.activity_scoring import *
-from fitness_toolkit.challenges_insight import *
-from fitness_toolkit.progress_reports import *
+# Tester script for fitness_toolkit
+# You can change this file as you wish. You need to import the 
+# functions from the fitness_toolkit package as you implmenet them.
+
 def main():
     logs = [
         ("Maya", "April Endurance", "Cycling", 80),
@@ -36,11 +37,11 @@ def main():
     print()
 
     print("6) leaderboard")
-    print("  ", leaderboard(logs,caps=caps))
+    print("  ", leaderboard(logs, caps=caps))
     print()
 
     print("7) display_challenge_totals")
-    display_challenge_totals(logs,caps=caps)
+    display_challenge_totals(logs, caps=caps)
     print()
 
     print("8) export_summary")
